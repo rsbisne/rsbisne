@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently working on various datasets, including Customer Churn Analysis, Company Sales Trends, Customer Campaign Reaction, and others.<br>Looking for a full-time role in the Data Analysis Domain (Flexible to AI Prompt or AI Agentic Role too).<br>Expertise in Excel, SQL, Python, and Power BI, which helps me Clearly Learn, predict, and visualize graphs and charts.<br>Quick Learner with experience in different domains such as Quality, Design, Coding, Drafting, and Writing.
+Currently working on various datasets, including Customer Churn Analysis, Company Sales Trends, Customer Campaign Reaction, and others.<br>Looking for a full-time role in the Data Analysis Domain (Flexible to AI Prompt or AI Agentic Role too).<br>Expertise in Excel, SQL, Python, and Power BI, which helps me Clearly Learn, predict, and visualize graphs and charts.<br>Quick Learner with experience in different domains such as Quality, Design, Coding, Drafting, and Writing.
 
 
 ## 🌐 Socials:
